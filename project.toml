@@ -1,0 +1,7 @@
+name = "cortes"
+horizon = "2026"
+repo = "orbitalfoundation/cortes-island"
+code = "local"
+deploy = "exe:cortes"
+autodeploy = false
+notes = ""
